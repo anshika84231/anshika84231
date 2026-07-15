@@ -1,8 +1,3 @@
-## Hi there 👋
-
-<!--
-**anshika84231/anshika84231** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 <h1 align="center">Hi 👋, I'm Anshika Singh</h1>
 
 <h3 align="center">Final Year B.Tech Student | Data Analytics Enthusiast</h3>
